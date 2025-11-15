@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трекер Привычек | Мои Цели</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    
+    <header class="header">
+        <div class="header-content">
+            <h1>✨ Трекер Привычек</h1>
+            <p>Создавайте полезные привычки и достигайте своих целей каждый день!</p>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-link active">
+                📋 Привычки
+            </a>
+            <a href="analytics.html" class="nav-link">
+                📊 Статистика
+            </a>
+        </div>
+    </nav>
+    
+    <main class="container">
+        
+       
+        <section class="dashboard">
+            <div class="stat-card total">
+                <h3>Всего привычек</h3>
+                <div class="stat-number">12</div>
+                <span class="badge badge-info">Активных</span>
+            </div>
+            
+            <div class="stat-card completed">
+                <h3>Выполнено сегодня</h3>
+                <div class="stat-number">8</div>
+                <span class="badge badge-success">67%</span>
+            </div>
+            
+            <div class="stat-card streak">
+                <h3>Текущая серия</h3>
+                <div class="stat-number">15</div>
+                <span class="badge badge-warning">🔥 Дней подряд</span>
+            </div>
+            
+            <div class="stat-card progress">
+                <h3>Общий прогресс</h3>
+                <div class="stat-number">85%</div>
+                <span class="badge badge-success">Отлично!</span>
+            </div>
+        </section>
+
+       
+        <section class="habits-section">
+            <div class="section-header">
+                <h2>📋 Мои Привычки</h2>
+                <button class="btn btn-primary">+ Добавить привычку</button>
+            </div>
+            
+            <div class="habits-grid">
+                
+               
+                <div class="habit-card morning">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">🌅 Утренняя медитация</h3>
+                            <span class="habit-time">Утро</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        10 минут медитации для спокойного начала дня
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                        <div class="progress-text">17 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+                
+                <div class="habit-card morning">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">💧 Стакан воды</h3>
+                            <span class="habit-time">Утро</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        Выпить стакан воды сразу после пробуждения
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%;"></div>
+                        </div>
+                        <div class="progress-text">19 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+                
+                <div class="habit-card anytime">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">📚 Чтение книг</h3>
+                            <span class="habit-time">В любое время</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        Читать минимум 30 минут в день
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                        <div class="progress-text">14 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+                
+                <div class="habit-card anytime">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">🏃‍♀️ Физическая активность</h3>
+                            <span class="habit-time">В любое время</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        30 минут упражнений или прогулка
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                        <div class="progress-text">12 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+                
+                <div class="habit-card evening">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">📝 Ведение дневника</h3>
+                            <span class="habit-time">Вечер</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        Записать главные события и мысли дня
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                        <div class="progress-text">15 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+               
+                <div class="habit-card evening">
+                    <div class="habit-header">
+                        <div>
+                            <h3 class="habit-title">😴 Сон в 22:00</h3>
+                            <span class="habit-time">Вечер</span>
+                        </div>
+                    </div>
+                    <p class="habit-description">
+                        Лечь спать не позже 22:00 для здорового сна
+                    </p>
+                    <div class="habit-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 55%;"></div>
+                        </div>
+                        <div class="progress-text">11 из 20 дней</div>
+                    </div>
+                    <div class="habit-actions">
+                        <button class="btn btn-success btn-small">✓ Выполнено</button>
+                        <button class="btn btn-primary btn-small">Подробнее</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+        <section class="calendar-section">
+            <div class="section-header">
+                <h2>📅 Календарь Прогресса</h2>
+            </div>
+            
+            <div class="calendar-grid">
+               
+                <div class="calendar-day header">ПН</div>
+                <div class="calendar-day header">ВТ</div>
+                <div class="calendar-day header">СР</div>
+                <div class="calendar-day header">ЧТ</div>
+                <div class="calendar-day header">ПТ</div>
+                <div class="calendar-day header">СБ</div>
+                <div class="calendar-day header">ВС</div>
+                
+               
+                <div class="calendar-day completed">1</div>
+                <div class="calendar-day completed">2</div>
+                <div class="calendar-day partial">3</div>
+                <div class="calendar-day completed">4</div>
+                <div class="calendar-day completed">5</div>
+                <div class="calendar-day completed">6</div>
+                <div class="calendar-day completed">7</div>
+                
+                <div class="calendar-day completed">8</div>
+                <div class="calendar-day partial">9</div>
+                <div class="calendar-day completed">10</div>
+                <div class="calendar-day completed">11</div>
+                <div class="calendar-day missed">12</div>
+                <div class="calendar-day completed">13</div>
+                <div class="calendar-day completed">14</div>
+                
+                <div class="calendar-day completed">15</div>
+                <div class="calendar-day completed">16</div>
+                <div class="calendar-day completed">17</div>
+                <div class="calendar-day partial">18</div>
+                <div class="calendar-day completed">19</div>
+                <div class="calendar-day completed">20</div>
+                <div class="calendar-day completed">21</div>
+                
+                <div class="calendar-day completed">22</div>
+                <div class="calendar-day completed">23</div>
+                <div class="calendar-day completed">24</div>
+                <div class="calendar-day completed">25</div>
+                <div class="calendar-day partial">26</div>
+                <div class="calendar-day completed">27</div>
+                <div class="calendar-day completed">28</div>
+            </div>
+        </section>
+
+        
+        <section class="add-habit-form">
+            <h2 class="text-center mb-2">➕ Добавить новую привычку</h2>
+            
+            <form>
+                <div class="form-group">
+                    <label for="habit-name">Название привычки</label>
+                    <input 
+                        type="text" 
+                        id="habit-name" 
+                        class="form-control" 
+                        placeholder="Например: Утренняя зарядка"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="habit-description">Описание</label>
+                    <textarea 
+                        id="habit-description" 
+                        class="form-control" 
+                        rows="3"
+                        placeholder="Опишите детали привычки..."
+                    ></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="habit-time">Время выполнения</label>
+                    <select id="habit-time" class="form-control">
+                        <option value="morning">Утро</option>
+                        <option value="afternoon">День</option>
+                        <option value="evening">Вечер</option>
+                        <option value="anytime">В любое время</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="habit-goal">Цель (дней)</label>
+                    <input 
+                        type="number" 
+                        id="habit-goal" 
+                        class="form-control" 
+                        placeholder="30"
+                        min="1"
+                    >
+                </div>
+                
+                <div class="text-center mt-2">
+                    <button type="submit" class="btn btn-primary">
+                        Создать привычку
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
