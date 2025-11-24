@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Статистика и Аналитика | Трекер Привычек</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    
+    
+    <header class="header">
+        <div class="header-content">
+            <h1>📊 Статистика и Аналитика</h1>
+            <p>Отслеживайте свой прогресс и достижения</p>
+        </div>
+    </header>
+
+    
+    <nav class="navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-link">
+                📋 Привычки
+            </a>
+            <a href="analytics.html" class="nav-link active">
+                📊 Статистика
+            </a>
+        </div>
+    </nav>
+
+    
+    <main class="container">
+
+        
+        <section class="quote-section">
+            <div class="quote-card">
+                <div class="quote-icon">💡</div>
+                <p class="quote-text" id="motivational-quote">
+                    "Успех - это сумма небольших усилий, повторяемых изо дня в день."
+                </p>
+                <p class="quote-author">- Роберт Кольер</p>
+            </div>
+        </section>
+
+        
+        <section class="stats-overview">
+            <h2 class="section-title">📈 Общая статистика</h2>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-value" id="total-completions">0</div>
+                    <div class="stat-label">Всего выполнений</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">🔥</div>
+                    <div class="stat-value" id="longest-streak">0</div>
+                    <div class="stat-label">Лучшая серия</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-value" id="total-achievements">0</div>
+                    <div class="stat-label">Достижений</div>
+                </div>
+                
+                <div class="stat-box">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-value" id="active-days">0</div>
+                    <div class="stat-label">Активных дней</div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="charts-section">
+            <h2 class="section-title">📊 Графики прогресса</h2>
+            
+            <div class="charts-grid">
+                
+                <div class="chart-card">
+                    <h3 class="chart-title">Прогресс за последние 7 дней</h3>
+                    <canvas id="weeklyChart"></canvas>
+                </div>
+                
+                
+                <div class="chart-card">
+                    <h3 class="chart-title">Распределение по времени суток</h3>
+                    <canvas id="timeDistributionChart"></canvas>
+                </div>
+            </div>
+
+            
+            <div class="chart-card full-width">
+                <h3 class="chart-title">Прогресс каждой привычки</h3>
+                <canvas id="habitsProgressChart"></canvas>
+            </div>
+        </section>
+
+       
+        <section class="achievements-section">
+            <h2 class="section-title">🏆 Достижения</h2>
+            
+            <div class="achievements-grid" id="achievements-container">
+               
+            </div>
+        </section>
+
+        
+        <section class="heatmap-section">
+            <h2 class="section-title">🗓️ Карта активности</h2>
+            
+            <div class="heatmap-container" id="activity-heatmap">
+                
+            </div>
+            
+            <div class="heatmap-legend">
+                <span class="legend-label">Меньше</span>
+                <div class="legend-color level-0"></div>
+                <div class="legend-color level-1"></div>
+                <div class="legend-color level-2"></div>
+                <div class="legend-color level-3"></div>
+                <div class="legend-color level-4"></div>
+                <span class="legend-label">Больше</span>
+            </div>
+        </section>
+
+        
+        <section class="top-habits-section">
+            <h2 class="section-title">⭐ Топ привычек</h2>
+            
+            <div class="top-habits-list" id="top-habits">
+                
+            </div>
+        </section>
+
+        
+        <section class="export-section">
+            <h2 class="section-title">💾 Экспорт данных</h2>
+            
+            <div class="export-card">
+                <p class="export-description">
+                    Сохраните свою статистику для анализа или резервного копирования
+                </p>
+                <div class="export-buttons">
+                    <button class="btn btn-primary" onclick="exportToJSON()">
+                        📥 Скачать JSON
+                    </button>
+                    <button class="btn btn-primary" onclick="exportToCSV()">
+                        📊 Скачать CSV
+                    </button>
+                    <button class="btn btn-success" onclick="printStats()">
+                        🖨️ Печать отчёта
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="analytics.js"></script>
+</body>
+</html>
